@@ -16,10 +16,12 @@ def gioi_thieu():
     print("1. Hạng A: Phí 200.000đ/năm - Giảm 25% hóa đơn")
     print("2. Hạng B: Phí 100.000đ/năm - Giảm 10% hóa đơn")
 
+
 # Hàm 2: Hỏi khách muốn chọn hạng nào (trả về 'A', 'B' hoặc 'K' nếu không mua)
 def chon_hang_the():
     chon = input("Bạn có muốn mua thẻ không? (Nhập A, B hoặc Khong): ")
     return chon
+
 
 
 # Hàm 3: Tính tiền phải trả sau giảm giá (tính cả phí làm thẻ nếu có)
@@ -56,5 +58,3 @@ loai_the = chon_hang_the()
 # việc 3 và in kết quả
 ket_qua = tinh_tien(loai_the, so_tien_goc)
 print(f"--> Tổng số tiền bạn cần thanh toán là: {ket_qua:,.0f} VNĐ")
-
-3. 
